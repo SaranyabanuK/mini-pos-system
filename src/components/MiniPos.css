@@ -1,0 +1,74 @@
+/* General Layout */
+.pos-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  min-height: 100vh;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #ff5722;
+}
+
+h2 {
+  color: #333;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+/* Product List */
+.product-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-card button {
+  background: teal;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background: #00695c;
+}
+
+/* Cart */
+.cart {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+/* Checkout Form */
+form input {
+  width: 90%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+}
+
+form button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #388e3c;
+}
